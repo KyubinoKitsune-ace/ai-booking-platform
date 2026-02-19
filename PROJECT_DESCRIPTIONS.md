@@ -81,7 +81,7 @@ full-stack
 ## 📋 Usage Instructions
 
 ### For GitHub Repository:
-1. Go to your repository: https://github.com/Rainiver/airbnb-ai-booking-platform
+1. Go to your repository: https://github.com/KyubinoKitsune-ace/airbnb-ai-booking-platform
 2. Click the ⚙️ gear icon in the "About" section
 3. Paste the GitHub Description
 4. Add Website: `https://airbnb-ai-booking-platform.vercel.app`

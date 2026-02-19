@@ -1,6 +1,6 @@
 # 🏠 AI-Powered Travel Booking Platform
 
-[![CI](https://github.com/Rainiver/airbnb-ai-booking-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Rainiver/airbnb-ai-booking-platform/actions/workflows/ci.yml)
+[![CI](https://github.com/KyubinoKitsune-ace/airbnb-ai-booking-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/KyubinoKitsune-ace/airbnb-ai-booking-platform/actions/workflows/ci.yml)
 [![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?logo=vercel)](https://airbnb-ai-booking-platform.vercel.app)
 
 Full-stack intelligent travel booking system with **RAG + Multi-Agent AI**, featuring natural language search, dynamic pricing, and smart booking assistance.
@@ -63,7 +63,7 @@ Full-stack intelligent travel booking system with **RAG + Multi-Agent AI**, feat
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Rainiver/airbnb-ai-booking-platform.git
+git clone https://github.com/KyubinoKitsune-ace/airbnb-ai-booking-platform.git
 cd airbnb-ai-booking-platform
 
 # 2. Install dependencies
@@ -150,7 +150,7 @@ See [AI Setup Guide](./docs/AI_SETUP.md) for detailed configuration
 ## 🔗 Links
 
 - **Live Demo**: [airbnb-ai-booking-platform.vercel.app](https://airbnb-ai-booking-platform.vercel.app)  
-- **GitHub Repository**: [github.com/Rainiver/airbnb-ai-booking-platform](https://github.com/Rainiver/airbnb-ai-booking-platform)
+- **GitHub Repository**: [github.com/KyubinoKitsune-ace/airbnb-ai-booking-platform](https://github.com/KyubinoKitsune-ace/airbnb-ai-booking-platform)
 - **License**: MIT
 
 ---
